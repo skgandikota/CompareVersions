@@ -1,7 +1,7 @@
 name: 'CompareVersions'
 description: 'Compare two semantic version strings. Outputs diff type, whether version bumped, and comparison results.'
 branding:
-  icon: 'git-compare'
+  icon: 'git-merge'
   color: 'red'
 
 inputs:
