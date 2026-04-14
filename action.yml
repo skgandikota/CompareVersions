@@ -1,0 +1,46 @@
+name: 'CompareVersions'
+description: 'Compare two semantic version strings. Outputs diff type, whether version bumped, and comparison results.'
+branding:
+  icon: 'git-compare'
+  color: 'red'
+
+inputs:
+  current:
+    description: 'The current/new version string (e.g. "2.1.0", "v2.1.0-beta.1").'
+    required: true
+
+  previous:
+    description: 'The previous/old version string to compare against.'
+    required: true
+
+outputs:
+  diff:
+    description: 'The type of change: major, minor, patch, prerelease, none, or downgrade.'
+  bumped:
+    description: 'Whether the version was bumped (true/false).'
+  is_major:
+    description: 'Whether the change is a major bump (true/false).'
+  is_minor:
+    description: 'Whether the change is a minor bump (true/false).'
+  is_patch:
+    description: 'Whether the change is a patch bump (true/false).'
+  is_prerelease:
+    description: 'Whether the current version is a prerelease (true/false).'
+  current_major:
+    description: 'Major version of current.'
+  current_minor:
+    description: 'Minor version of current.'
+  current_patch:
+    description: 'Patch version of current.'
+  previous_major:
+    description: 'Major version of previous.'
+  previous_minor:
+    description: 'Minor version of previous.'
+  previous_patch:
+    description: 'Patch version of previous.'
+  result:
+    description: 'Comparison result: 1 if current > previous, -1 if current < previous, 0 if equal.'
+
+runs:
+  using: 'node20'
+  main: 'index.js'

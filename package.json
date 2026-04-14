@@ -1,0 +1,23 @@
+{
+  "name": "compareversions",
+  "version": "1.0.0",
+  "description": "GitHub Action to compare semantic version strings",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/skgandikota/CompareVersions.git"
+  },
+  "keywords": ["github-action", "semver", "version", "compare", "release"],
+  "author": "Saikoushik Gandikota",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/skgandikota/CompareVersions/issues"
+  },
+  "homepage": "https://github.com/skgandikota/CompareVersions#readme",
+  "dependencies": {
+    "@actions/core": "^3.0.0"
+  }
+}
